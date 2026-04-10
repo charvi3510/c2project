@@ -1,0 +1,13 @@
+/* index.wasm — WebAssembly Binary (Placeholder)
+ * ══════════════════════════════════════════════
+ * The actual .wasm is a BINARY file produced by Emscripten:
+ *   em++ main.cpp --pre-js pre.js -o index.html
+ *
+ * Every real .wasm starts with magic bytes: 00 61 73 6D (= \0asm)
+ * This placeholder is for GitHub upload documentation only.
+ * Replace with the actual binary from em++ compilation.
+ *
+ * Approximate sizes after compilation:
+ *   index.wasm  ~  80-220 KB  (gzipped ~40-80 KB)
+ *   index.js    ~ 100-200 KB  (Emscripten runtime)
+ */
